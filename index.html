@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A todo web app created using HTML, CSS and TS" />
+    <link rel="stylesheet" type="text/css" href="/index.css" />
+    <title>Todo App</title>
+  </head>
+  <body>
+    <script type="module" src="/src/index.ts"></script>
+    <div class="card">
+      <h1>My Tasks</h1>
+      <form id="form">
+        <div class="add-task">
+          <input id="input" type="text" placeholder="Add a new task…" autocomplete="off" />
+          <button type="submit" class="add-btn">Add</button>
+        </div>
+      </form>
+      <div class="task-stats">
+        <span id="task-count">No tasks yet</span>
+        <button type="button" id="clear" class="clear-btn">Clear All</button>
+      </div>
+      <ul id="list"></ul>
+      <div id="empty-state" class="empty-state">
+        Nothing to do — add a task above!
+      </div>
+    </div>
+  </body>
+</html>
